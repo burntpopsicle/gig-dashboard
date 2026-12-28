@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T18:25:10Z",
+  "generated_at": "2026-12-28T01:03:26Z",
   "generator": "gig-radar-scraper",
   "source": "OpenTrain AI public listings (https://www.opentrain.ai/jobs/) - includes Handshake AI and partner roles",
   "active_count": 34,
@@ -77,7 +77,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:37Z",
+   "last_seen": "2026-12-28T01:03:55Z",
    "active": true
   },
   {
@@ -148,7 +148,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:34Z",
+   "last_seen": "2026-12-28T01:03:53Z",
    "active": true
   },
   {
@@ -218,7 +218,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:39Z",
+   "last_seen": "2026-12-28T01:03:58Z",
    "active": true
   },
   {
@@ -230,6 +230,7 @@
    "sources": [
     "domain:geospatial",
     "domain:gis",
+    "search:GIS",
     "search:QGIS",
     "search:spatial data"
    ],
@@ -288,7 +289,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:41Z",
+   "last_seen": "2026-12-28T01:03:59Z",
    "active": true
   },
   {
@@ -304,7 +305,7 @@
    ],
    "posted": "2026-11-06",
    "posted_text": "Nov 6, 2026",
-   "valid_through": "2027-01-25",
+   "valid_through": "2027-01-26",
    "expired": false,
    "pay_text": "$60-$110 USD/hr",
    "pay_min": 60.0,
@@ -437,7 +438,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:38Z",
+   "last_seen": "2026-12-28T01:03:57Z",
    "active": true
   },
   {
@@ -507,7 +508,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:38Z",
+   "last_seen": "2026-12-28T01:03:57Z",
    "active": true
   },
   {
@@ -523,7 +524,7 @@
    ],
    "posted": "2026-11-09",
    "posted_text": "Nov 9, 2026",
-   "valid_through": "2027-01-25",
+   "valid_through": "2027-01-26",
    "expired": false,
    "pay_text": "$100 USD/hr",
    "pay_min": 100.0,
@@ -653,7 +654,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:37Z",
+   "last_seen": "2026-12-28T01:03:56Z",
    "active": true
   },
   {
@@ -721,7 +722,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:37Z",
+   "last_seen": "2026-12-28T01:03:57Z",
    "active": true
   },
   {
@@ -843,7 +844,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:38Z",
+   "last_seen": "2026-12-28T01:03:55Z",
    "active": true
   },
   {
@@ -909,7 +910,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:35Z",
+   "last_seen": "2026-12-28T01:03:53Z",
    "active": true
   },
   {
@@ -924,7 +925,7 @@
    ],
    "posted": "2026-11-05",
    "posted_text": "Nov 5, 2026",
-   "valid_through": "2027-01-25",
+   "valid_through": "2027-01-26",
    "expired": false,
    "pay_text": "$95 USD/hr",
    "pay_min": 95.0,
@@ -1053,7 +1054,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:35Z",
+   "last_seen": "2026-12-28T01:03:53Z",
    "active": true
   },
   {
@@ -1121,7 +1122,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:34Z",
+   "last_seen": "2026-12-28T01:03:52Z",
    "active": true
   },
   {
@@ -1135,7 +1136,7 @@
    ],
    "posted": "2026-11-08",
    "posted_text": "Nov 8, 2026",
-   "valid_through": "2027-01-25",
+   "valid_through": "2027-01-26",
    "expired": false,
    "pay_text": "Up to $100 USD/hr",
    "pay_min": null,
@@ -1268,7 +1269,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:36Z",
+   "last_seen": "2026-12-28T01:03:55Z",
    "active": true
   },
   {
@@ -1337,7 +1338,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:36Z",
+   "last_seen": "2026-12-28T01:03:55Z",
    "active": true
   },
   {
@@ -1453,7 +1454,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:33Z",
+   "last_seen": "2026-12-28T01:03:52Z",
    "active": true
   },
   {
@@ -1516,7 +1517,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:38Z",
+   "last_seen": "2026-12-28T01:03:56Z",
    "active": true
   },
   {
@@ -1580,7 +1581,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:40Z",
+   "last_seen": "2026-12-28T01:03:59Z",
    "active": true
   },
   {
@@ -1662,7 +1663,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:34Z",
+   "last_seen": "2026-12-28T01:03:53Z",
    "active": true
   },
   {
@@ -1676,7 +1677,7 @@
    ],
    "posted": "2026-11-11",
    "posted_text": "Nov 11, 2026",
-   "valid_through": "2027-01-25",
+   "valid_through": "2027-01-26",
    "expired": false,
    "pay_text": "$300 USD/task",
    "pay_min": 300.0,
@@ -1802,7 +1803,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:35Z",
+   "last_seen": "2026-12-28T01:03:53Z",
    "active": true
   },
   {
@@ -1865,7 +1866,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:36Z",
+   "last_seen": "2026-12-28T01:03:53Z",
    "active": true
   },
   {
@@ -2008,7 +2009,7 @@
    "apply_hint": "Apply on OpenTrain",
    "partner_apply": false,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:35Z",
+   "last_seen": "2026-12-28T01:03:53Z",
    "active": true
   },
   {
@@ -2022,7 +2023,7 @@
    ],
    "posted": "2026-10-29",
    "posted_text": "Oct 29, 2026",
-   "valid_through": "2027-01-25",
+   "valid_through": "2027-01-26",
    "expired": false,
    "pay_text": "$40-$100 USD/hr",
    "pay_min": 40.0,
@@ -2125,7 +2126,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:40Z",
+   "last_seen": "2026-12-28T01:03:58Z",
    "active": true
   },
   {
@@ -2195,7 +2196,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:40Z",
+   "last_seen": "2026-12-28T01:03:59Z",
    "active": true
   },
   {
@@ -2264,7 +2265,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:38Z",
+   "last_seen": "2026-12-28T01:03:57Z",
    "active": true
   },
   {
@@ -2327,7 +2328,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:39Z",
+   "last_seen": "2026-12-28T01:03:58Z",
    "active": true
   },
   {
@@ -2394,7 +2395,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:36Z",
+   "last_seen": "2026-12-28T01:03:54Z",
    "active": true
   },
   {
@@ -2464,7 +2465,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:35Z",
+   "last_seen": "2026-12-28T01:03:53Z",
    "active": true
   },
   {
@@ -2478,7 +2479,7 @@
    ],
    "posted": "2026-11-11",
    "posted_text": "Nov 11, 2026",
-   "valid_through": "2027-01-25",
+   "valid_through": "2027-01-26",
    "expired": false,
    "pay_text": "$50 USD/hr",
    "pay_min": 50.0,
@@ -2606,7 +2607,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:39Z",
+   "last_seen": "2026-12-28T01:03:58Z",
    "active": true
   },
   {
@@ -2621,7 +2622,7 @@
    ],
    "posted": "2026-12-19",
    "posted_text": "Dec 19, 2026",
-   "valid_through": "2027-01-25",
+   "valid_through": "2027-01-26",
    "expired": false,
    "pay_text": "$150 USD/hr",
    "pay_min": 150.0,
@@ -2751,7 +2752,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:36Z",
+   "last_seen": "2026-12-28T01:03:55Z",
    "active": true
   },
   {
@@ -2822,7 +2823,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:34Z",
+   "last_seen": "2026-12-28T01:03:53Z",
    "active": true
   },
   {
@@ -2837,7 +2838,7 @@
    ],
    "posted": "2026-11-05",
    "posted_text": "Nov 5, 2026",
-   "valid_through": "2027-01-25",
+   "valid_through": "2027-01-26",
    "expired": false,
    "pay_text": "$75 USD/hr",
    "pay_min": 75.0,
@@ -2968,7 +2969,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:36Z",
+   "last_seen": "2026-12-28T01:03:54Z",
    "active": true
   },
   {
@@ -3046,7 +3047,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:36Z",
+   "last_seen": "2026-12-28T01:03:54Z",
    "active": true
   },
   {
@@ -3111,7 +3112,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:34Z",
+   "last_seen": "2026-12-28T01:03:53Z",
    "active": true
   },
   {
@@ -3178,7 +3179,7 @@
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-27T18:25:39Z",
+   "last_seen": "2026-12-28T01:03:58Z",
    "active": true
   }
  ]
