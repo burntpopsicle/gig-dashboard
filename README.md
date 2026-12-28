@@ -19,6 +19,10 @@ A mobile-friendly static dashboard that tracks geospatial / GIS / land-survey / 
    - Save / Applied / Skip statuses stored in `localStorage` on your device
    - Quick-launch links to login-required platforms (Handshake AI, OpenTrain, Prolific, Dscout, UserTesting, Outlier, Mindrift, Testlio)
 
+## Desktop shortcut
+
+A **Gig Radar** shortcut (radar icon) is on your Desktop and in the Start Menu. It opens the live dashboard in your default browser. If you ever move the repo folder, update the shortcut's icon path (or recreate it with `docs/icons/gig-radar.ico`).
+
 ## Install on iPhone (home-screen app)
 
 1. Open https://burntpopsicle.github.io/gig-dashboard/ in Safari.
