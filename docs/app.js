@@ -217,6 +217,8 @@
     metaBits.push((job.apply_hint || "Open listing to apply") + ".");
     metaBits.push("Posted " + (job.posted || "?") + (job.valid_through ? " · listed until " + job.valid_through : "") + ".");
     metaBits.push("First seen " + (job.first_seen ? new Date(job.first_seen).toLocaleDateString() : "?") + " · source: " + (job.source || "OpenTrain AI") + ".");
+    if (job.company && job.source && job.company.toLowerCase() !== job.source.toLowerCase()) metaBits.push("Company: " + job.company + ".");
+    if (job.also_sources && job.also_sources.length) metaBits.push("Also listed on " + job.also_sources.join(", ") + ".");
     if (job.countries_count > 1) metaBits.push("Open to " + job.countries_count + " countries (includes the U.S.).");
     if (job.engagement) metaBits.push("Engagement: " + job.engagement + ".");
     kids.push(el("p", { class: "detail-meta", text: metaBits.join(" ") }));
@@ -252,7 +254,9 @@
     var pl = postedLabel(job);
     if (pl) metaBits.push(pl);
 
-    var tags = (job.tags || []).map(function (t) { return el("span", { class: "tag", text: t }); });
+    var tags = [];
+    if (job.source) tags.push(el("span", { class: "tag src", text: "via " + job.source }));
+    tags = tags.concat((job.tags || []).map(function (t) { return el("span", { class: "tag", text: t }); }));
     if (job.active && !job.degree_required) tags.push(el("span", { class: "tag", text: "No degree needed" }));
     if (job.no_ai_experience_needed) tags.push(el("span", { class: "tag", text: "No AI experience needed" }));
     if (job.python_mentioned) tags.push(el("span", { class: "tag", text: "Python mentioned" }));

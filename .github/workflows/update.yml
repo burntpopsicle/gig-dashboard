@@ -35,7 +35,7 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
-      - name: Scrape OpenTrain listings
+      - name: Scrape job listings (OpenTrain, Micro1, Mercor, Meridial, AlignList)
         run: python scraper.py --out docs/data/jobs.json
 
       - name: Commit refreshed data
