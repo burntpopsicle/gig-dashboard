@@ -1137,8 +1137,11 @@ def scrape_micro1(session: requests.Session, prev: dict[str, dict], run_iso: str
     sm = get(session, f"{MICRO1_BASE}/sitemap.xml")
     if not sm:
         print("Micro1: sitemap unavailable", file=sys.stderr)
-        return []
+        return None
     urls = [u for u in re.findall(r"<loc>(.*?)</loc>", sm) if "/post/" in u]
+    if not urls:
+        print("Micro1: sitemap returned no job URLs", file=sys.stderr)
+        return None
 
     def work(url: str):
         page = get(session, url)
@@ -1303,16 +1306,16 @@ def scrape_mercor(session: requests.Session, prev: dict[str, dict], run_iso: str
     page = get(session, MERCOR_JOBS_URL, timeout=40)
     if not page:
         print("Mercor: jobs page unavailable", file=sys.stderr)
-        return []
+        return None
     m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
     if not m:
         print("Mercor: __NEXT_DATA__ not found", file=sys.stderr)
-        return []
+        return None
     try:
         nd = json.loads(m.group(1))
     except Exception as e:
         print(f"Mercor: could not parse __NEXT_DATA__: {e}", file=sys.stderr)
-        return []
+        return None
     listings: list = []
     queries = nd.get("props", {}).get("pageProps", {}).get("dehydratedState", {}).get("queries", []) or []
     for q in queries:
@@ -1361,12 +1364,12 @@ def scrape_meridial(session: requests.Session, prev: dict[str, dict], run_iso: s
     txt = get(session, MERIDIAL_BOARD_API, timeout=60)
     if not txt:
         print("Meridial: Greenhouse API unavailable", file=sys.stderr)
-        return []
+        return None
     try:
         data = json.loads(txt)
     except Exception as e:
         print(f"Meridial: could not parse Greenhouse JSON: {e}", file=sys.stderr)
-        return []
+        return None
     jobs = data.get("jobs") or []
     # Group by normalized title; keep only US-eligible locations.
     groups: dict[str, list[dict]] = {}
@@ -1578,7 +1581,7 @@ def scrape_alignlist(session: requests.Session, prev: dict[str, dict], run_iso: 
 
     if not cards:
         print("AlignList: no job cards found", file=sys.stderr)
-        return []
+        return None
 
     def work(href: str):
         page = get(session, f"{ALIGNLIST_BASE}{href}")
@@ -1726,8 +1729,28 @@ def main() -> int:
     skipped_not_us = 0
     skipped_expired = 0
 
+    source_meta = {
+        "micro1": ("micro1-", "Micro1"),
+        "mercor": ("mercor-", "Mercor"),
+        "meridial": ("meridial-", "Meridial"),
+        "alignlist": ("alignlist-", "AlignList"),
+    }
+
+    def carried_forward(name: str) -> list[dict]:
+        """When a source is unreachable (e.g. blocked from CI IPs), keep its last-known leads active."""
+        prefix, label = source_meta.get(name, ("", ""))
+        out = []
+        for jid, old in prev.items():
+            if old.get("source") == label or str(jid).startswith(prefix):
+                if old.get("active"):
+                    o = dict(old)
+                    o["active"] = True
+                    o["stale"] = False
+                    o["source_carried"] = True
+                    out.append(o)
+        return out
+
     def run_source(name: str, fn):
-        nonlocal skipped_not_us, skipped_expired
         if name not in enabled:
             return []
         t0 = time.time()
@@ -1735,8 +1758,13 @@ def main() -> int:
             res = fn()
         except Exception as e:
             print(f"! {name} failed: {e}", file=sys.stderr)
-            return []
+            res = None
         print(f"  ({name} finished in {time.time() - t0:.1f}s)")
+        if res is None:
+            carried = carried_forward(name)
+            if carried:
+                print(f"  {name}: source unavailable - carrying forward {len(carried)} previous lead(s)")
+            return carried
         return res
 
     if "opentrain" in enabled:

@@ -78,4 +78,5 @@ All in `scraper.py`:
 - Login-gated platforms (Handshake tasks, Prolific studies, Outlier queues, UserTesting tests, AfterQuery/Begun/Terac profiles) cannot be scraped — the dashboard links to them instead.
 - Statuses (Saved/Applied/Skipped) are stored per browser/device, not on a server.
 - Job listings change and some OpenTrain pages redirect to Handshake AI to finish the application. AlignList is an aggregator and can occasionally lag behind a company closing a role, so confirm details on the listing page before applying.
-- Scraping is polite/low-frequency: roughly 500 small public page fetches per run (mostly Micro1's ~370 open job pages), every 3 hours. If a source is down, the run continues with the others.
+- Scraping is polite/low-frequency: roughly 500 small public page fetches per run (mostly Micro1's ~370 open job pages), every 3 hours. If a source is down or unreachable, the run continues with the others.
+- Micro1 blocks GitHub Actions' cloud IPs (HTTP 403), so the scheduled workflow carries forward the last locally-confirmed Micro1 leads (their details say the source couldn't be re-checked) instead of dropping them. Run `python scraper.py --out docs/data/jobs.json` on the PC now and then, commit and push, to refresh Micro1 (and all other sources).

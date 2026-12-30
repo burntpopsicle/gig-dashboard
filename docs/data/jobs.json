@@ -1,15 +1,16 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T15:44:13Z",
+  "generated_at": "2026-12-30T15:47:19Z",
   "generator": "gig-radar-scraper",
   "source": "OpenTrain AI, Micro1, Mercor, Meridial (Invisible), and AlignList public job listings",
   "by_source": {
    "OpenTrain AI": 40,
    "Meridial": 5,
    "Mercor": 1,
-   "AlignList": 7
+   "AlignList": 7,
+   "Micro1": 1
   },
-  "active_count": 53,
+  "active_count": 54,
   "new_count": 0,
   "total_count": 54,
   "skipped_not_us": 3,
@@ -164,7 +165,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:50Z",
+   "last_seen": "2026-12-30T15:47:42Z",
    "active": true
   },
   {
@@ -237,7 +238,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:44Z",
+   "last_seen": "2026-12-30T15:47:40Z",
    "active": true
   },
   {
@@ -309,7 +310,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:51Z",
+   "last_seen": "2026-12-30T15:47:44Z",
    "active": true
   },
   {
@@ -381,7 +382,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:48Z",
+   "last_seen": "2026-12-30T15:47:43Z",
    "active": true
   },
   {
@@ -454,7 +455,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:53Z",
+   "last_seen": "2026-12-30T15:47:44Z",
    "active": true
   },
   {
@@ -509,7 +510,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:45:02Z",
+   "last_seen": "2026-12-30T15:48:01Z",
    "active": true
   },
   {
@@ -631,9 +632,11 @@
    "match": 32,
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
-   "also_sources": [],
+   "also_sources": [
+    "Micro1"
+   ],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:48Z",
+   "last_seen": "2026-12-30T15:47:41Z",
    "active": true
   },
   {
@@ -703,7 +706,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:48Z",
+   "last_seen": "2026-12-30T15:47:42Z",
    "active": true
   },
   {
@@ -852,7 +855,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:47Z",
+   "last_seen": "2026-12-30T15:47:42Z",
    "active": true
   },
   {
@@ -996,7 +999,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:51Z",
+   "last_seen": "2026-12-30T15:47:44Z",
    "active": true
   },
   {
@@ -1070,7 +1073,7 @@
     "AlignList"
    ],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:50Z",
+   "last_seen": "2026-12-30T15:47:42Z",
    "active": true
   },
   {
@@ -1131,7 +1134,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:44:59Z",
+   "last_seen": "2026-12-30T15:47:58Z",
    "active": true
   },
   {
@@ -1277,7 +1280,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:44Z",
+   "last_seen": "2026-12-30T15:47:40Z",
    "active": true
   },
   {
@@ -1342,7 +1345,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:50Z",
+   "last_seen": "2026-12-30T15:47:42Z",
    "active": true
   },
   {
@@ -1396,7 +1399,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:45:03Z",
+   "last_seen": "2026-12-30T15:48:02Z",
    "active": true
   },
   {
@@ -1460,7 +1463,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-29T23:33:33Z",
-   "last_seen": "2026-12-30T15:44:51Z",
+   "last_seen": "2026-12-30T15:47:44Z",
    "active": true
   },
   {
@@ -1530,7 +1533,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:42Z",
+   "last_seen": "2026-12-30T15:47:40Z",
    "active": true
   },
   {
@@ -1603,7 +1606,7 @@
     "AlignList"
    ],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:44Z",
+   "last_seen": "2026-12-30T15:47:40Z",
    "active": true
   },
   {
@@ -1662,7 +1665,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:45:02Z",
+   "last_seen": "2026-12-30T15:48:01Z",
    "active": true
   },
   {
@@ -1810,7 +1813,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:45Z",
+   "last_seen": "2026-12-30T15:47:42Z",
    "active": true
   },
   {
@@ -1958,7 +1961,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:48Z",
+   "last_seen": "2026-12-30T15:47:42Z",
    "active": true
   },
   {
@@ -2024,7 +2027,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:54Z",
+   "last_seen": "2026-12-30T15:47:44Z",
    "active": true
   },
   {
@@ -2143,7 +2146,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:51Z",
+   "last_seen": "2026-12-30T15:47:44Z",
    "active": true
   },
   {
@@ -2201,7 +2204,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:45:02Z",
+   "last_seen": "2026-12-30T15:48:01Z",
    "active": true
   },
   {
@@ -2343,7 +2346,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:46Z",
+   "last_seen": "2026-12-30T15:47:40Z",
    "active": true
   },
   {
@@ -2483,7 +2486,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:45:08Z",
+   "last_seen": "2026-12-30T15:48:06Z",
    "active": true
   },
   {
@@ -2538,7 +2541,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:45:02Z",
+   "last_seen": "2026-12-30T15:48:01Z",
    "active": true
   },
   {
@@ -2601,7 +2604,129 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-29T23:33:33Z",
-   "last_seen": "2026-12-30T15:44:52Z",
+   "last_seen": "2026-12-30T15:47:43Z",
+   "active": true
+  },
+  {
+   "id": "micro1-9318f7f5-c848-42f6-b0bf-6f9f0a7feb37",
+   "slug": "micro1-9318f7f5-c848-42f6-b0bf-6f9f0a7feb37",
+   "title": "UAS and Robotics SME",
+   "url": "https://jobs.micro1.ai/post/9318f7f5-c848-42f6-b0bf-6f9f0a7feb37",
+   "source": "Micro1",
+   "sources": [
+    "micro1:sitemap"
+   ],
+   "company": "Micro1",
+   "posted": "2026-12-14",
+   "posted_text": "Dec 14, 2026",
+   "valid_through": "2027-02-12",
+   "expired": false,
+   "pay_text": "$80-$250 USD/hr",
+   "pay_min": 80.0,
+   "pay_max": 250.0,
+   "pay_unit": "hr",
+   "hours": "Flexible",
+   "engagement": "Contract",
+   "location_scope": "58 countries",
+   "country_codes": [
+    "Bangladesh",
+    "Hong Kong",
+    "India",
+    "Indonesia",
+    "Japan",
+    "Kazakhstan",
+    "Kyrgyzstan",
+    "Malaysia",
+    "Pakistan",
+    "Philippines",
+    "Singapore",
+    "Sri Lanka",
+    "Taiwan",
+    "Thailand",
+    "Uzbekistan",
+    "Vietnam",
+    "Austria",
+    "Belarus",
+    "Belgium",
+    "Denmark",
+    "France",
+    "Germany",
+    "Greece",
+    "Italy",
+    "Netherlands",
+    "Portugal",
+    "Russia",
+    "Spain",
+    "Switzerland",
+    "United Kingdom",
+    "Argentina",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Mexico",
+    "Peru",
+    "Algeria",
+    "Bahrain",
+    "Egypt",
+    "Iraq",
+    "Jordan",
+    "Kuwait",
+    "Lebanon",
+    "Libya",
+    "Morocco",
+    "Oman",
+    "Palestine",
+    "Qatar",
+    "Saudi Arabia",
+    "Tunisia",
+    "United Arab Emirates",
+    "United States",
+    "Canada",
+    "Nigeria",
+    "Kenya",
+    "South Africa",
+    "Ghana",
+    "Ethiopia"
+   ],
+   "countries_count": 58,
+   "us_ok": true,
+   "summary": "Evaluate and respond to technical prompts related to uncrewed air, ground, and maritime systems, drawing upon real-world operations and maintenance experience.",
+   "work": [
+    "Evaluate and respond to technical prompts related to uncrewed air, ground, and maritime systems, drawing upon real-world operations and maintenance experience.",
+    "Generate detailed, scenario-based explanations of handling, integration, and troubleshooting in UAS and robotics contexts.",
+    "Identify and articulate common technical errors and pitfalls in UAS and robotics applications, clarifying their operational impact.",
+    "Develop and review training content that supports the accurate transfer of technical know-how in UAS capabilities and robotic system operations.",
+    "Deliver high-quality written and verbal feedback for AI model improvement, ensuring clarity and accuracy for users performing capability tasks.",
+    "Participate in iterative quality review cycles, refining provided content based on guidance and peer input.",
+    "Contribute specialized insights on compliance, safety, system integration, and mission-readiness within the context of UAS and robotics assignments."
+   ],
+   "requirements": [
+    "Skills: uas operations, robotics systems, technical writing, training and instruction, system troubleshooting, compliance and safety protocols, system integration, mission-critical operations, quality review and feedback, communication skills"
+   ],
+   "preferred": [
+    "US persons with hands-on UAS experience - commercial or defense practitioners who build, integrate, or repair uncrewed air, ground, or maritime systems.",
+    "Background in building, integrating, operating, maintaining, or repairing uncrewed aerial, ground, or maritime systems, particularly those used in defense or advanced commercial applications.",
+    "Proven expertise as a trainer or instructor able to communicate complex technical concepts effectively to diverse audiences.",
+    "Strong written and verbal communication skills with attention to clarity, accuracy, and technical rigor.",
+    "Demonstrated ability to identify and explain technical errors that could impact platform performance or safety.",
+    "Experience with system-level testing, troubleshooting, or mission-critical operations involving advanced defense or robotics technology.",
+    "Familiarity with compliance, regulatory, and safety protocols in defense or robotics domains is a plus."
+   ],
+   "how_to_apply": [],
+   "tags": [
+    "LiDAR / UAS"
+   ],
+   "degree_required": false,
+   "ai_experience_required": false,
+   "no_ai_experience_needed": true,
+   "python_mentioned": false,
+   "relevance": 6,
+   "match": 14,
+   "apply_hint": "Apply on Micro1",
+   "partner_apply": false,
+   "also_sources": [],
+   "first_seen": "2026-12-30T15:39:05Z",
+   "last_seen": "2026-12-30T15:47:49Z",
    "active": true
   },
   {
@@ -2673,7 +2798,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:53Z",
+   "last_seen": "2026-12-30T15:47:44Z",
    "active": true
   },
   {
@@ -2744,7 +2869,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:50Z",
+   "last_seen": "2026-12-30T15:47:43Z",
    "active": true
   },
   {
@@ -2809,7 +2934,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:52Z",
+   "last_seen": "2026-12-30T15:47:44Z",
    "active": true
   },
   {
@@ -2877,9 +3002,11 @@
    "match": 13,
    "apply_hint": "Apply via hiring partner (usually Handshake AI)",
    "partner_apply": true,
-   "also_sources": [],
+   "also_sources": [
+    "Micro1"
+   ],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:46Z",
+   "last_seen": "2026-12-30T15:47:42Z",
    "active": true
   },
   {
@@ -2999,7 +3126,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:44:52Z",
+   "last_seen": "2026-12-30T15:47:44Z",
    "active": true
   },
   {
@@ -3067,7 +3194,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:44Z",
+   "last_seen": "2026-12-30T15:47:40Z",
    "active": true
   },
   {
@@ -3140,7 +3267,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:42Z",
+   "last_seen": "2026-12-30T15:47:39Z",
    "active": true
   },
   {
@@ -3207,7 +3334,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:44:51Z",
+   "last_seen": "2026-12-30T15:47:42Z",
    "active": true
   },
   {
@@ -3280,7 +3407,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:43Z",
+   "last_seen": "2026-12-30T15:47:40Z",
    "active": true
   },
   {
@@ -3424,7 +3551,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:45:07Z",
+   "last_seen": "2026-12-30T15:48:06Z",
    "active": true
   },
   {
@@ -3571,7 +3698,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:48Z",
+   "last_seen": "2026-12-30T15:47:41Z",
    "active": true
   },
   {
@@ -3710,7 +3837,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:45:07Z",
+   "last_seen": "2026-12-30T15:48:06Z",
    "active": true
   },
   {
@@ -3791,7 +3918,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:48Z",
+   "last_seen": "2026-12-30T15:47:41Z",
    "active": true
   },
   {
@@ -3909,7 +4036,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:42Z",
+   "last_seen": "2026-12-30T15:47:40Z",
    "active": true
   },
   {
@@ -3979,7 +4106,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:45Z",
+   "last_seen": "2026-12-30T15:47:41Z",
    "active": true
   },
   {
@@ -4063,7 +4190,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:45Z",
+   "last_seen": "2026-12-30T15:47:40Z",
    "active": true
   },
   {
@@ -4131,7 +4258,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-29T17:14:20Z",
-   "last_seen": "2026-12-30T15:44:44Z",
+   "last_seen": "2026-12-30T15:47:40Z",
    "active": true
   },
   {
@@ -4200,7 +4327,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-29T17:14:20Z",
-   "last_seen": "2026-12-30T15:44:45Z",
+   "last_seen": "2026-12-30T15:47:40Z",
    "active": true
   },
   {
@@ -4261,7 +4388,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:45:12Z",
+   "last_seen": "2026-12-30T15:48:09Z",
    "active": true
   },
   {
@@ -4406,7 +4533,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:46Z",
+   "last_seen": "2026-12-30T15:47:41Z",
    "active": true
   },
   {
@@ -4467,7 +4594,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:45:12Z",
+   "last_seen": "2026-12-30T15:48:09Z",
    "active": true
   },
   {
@@ -4534,7 +4661,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:42Z",
+   "last_seen": "2026-12-30T15:47:40Z",
    "active": true
   },
   {
@@ -4603,7 +4730,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-30T15:44:52Z",
+   "last_seen": "2026-12-30T15:47:44Z",
    "active": true
   },
   {
@@ -4668,7 +4795,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:45:08Z",
+   "last_seen": "2026-12-30T15:48:07Z",
    "active": true
   },
   {
@@ -4733,131 +4860,8 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:45:11Z",
+   "last_seen": "2026-12-30T15:48:09Z",
    "active": true
-  },
-  {
-   "id": "micro1-9318f7f5-c848-42f6-b0bf-6f9f0a7feb37",
-   "slug": "micro1-9318f7f5-c848-42f6-b0bf-6f9f0a7feb37",
-   "title": "UAS and Robotics SME",
-   "url": "https://jobs.micro1.ai/post/9318f7f5-c848-42f6-b0bf-6f9f0a7feb37",
-   "source": "Micro1",
-   "sources": [
-    "micro1:sitemap"
-   ],
-   "company": "Micro1",
-   "posted": "2026-12-14",
-   "posted_text": "Dec 14, 2026",
-   "valid_through": "2027-02-12",
-   "expired": false,
-   "pay_text": "$80-$250 USD/hr",
-   "pay_min": 80.0,
-   "pay_max": 250.0,
-   "pay_unit": "hr",
-   "hours": "Flexible",
-   "engagement": "Contract",
-   "location_scope": "58 countries",
-   "country_codes": [
-    "Bangladesh",
-    "Hong Kong",
-    "India",
-    "Indonesia",
-    "Japan",
-    "Kazakhstan",
-    "Kyrgyzstan",
-    "Malaysia",
-    "Pakistan",
-    "Philippines",
-    "Singapore",
-    "Sri Lanka",
-    "Taiwan",
-    "Thailand",
-    "Uzbekistan",
-    "Vietnam",
-    "Austria",
-    "Belarus",
-    "Belgium",
-    "Denmark",
-    "France",
-    "Germany",
-    "Greece",
-    "Italy",
-    "Netherlands",
-    "Portugal",
-    "Russia",
-    "Spain",
-    "Switzerland",
-    "United Kingdom",
-    "Argentina",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Mexico",
-    "Peru",
-    "Algeria",
-    "Bahrain",
-    "Egypt",
-    "Iraq",
-    "Jordan",
-    "Kuwait",
-    "Lebanon",
-    "Libya",
-    "Morocco",
-    "Oman",
-    "Palestine",
-    "Qatar",
-    "Saudi Arabia",
-    "Tunisia",
-    "United Arab Emirates",
-    "United States",
-    "Canada",
-    "Nigeria",
-    "Kenya",
-    "South Africa",
-    "Ghana",
-    "Ethiopia"
-   ],
-   "countries_count": 58,
-   "us_ok": true,
-   "summary": "Evaluate and respond to technical prompts related to uncrewed air, ground, and maritime systems, drawing upon real-world operations and maintenance experience.",
-   "work": [
-    "Evaluate and respond to technical prompts related to uncrewed air, ground, and maritime systems, drawing upon real-world operations and maintenance experience.",
-    "Generate detailed, scenario-based explanations of handling, integration, and troubleshooting in UAS and robotics contexts.",
-    "Identify and articulate common technical errors and pitfalls in UAS and robotics applications, clarifying their operational impact.",
-    "Develop and review training content that supports the accurate transfer of technical know-how in UAS capabilities and robotic system operations.",
-    "Deliver high-quality written and verbal feedback for AI model improvement, ensuring clarity and accuracy for users performing capability tasks.",
-    "Participate in iterative quality review cycles, refining provided content based on guidance and peer input.",
-    "Contribute specialized insights on compliance, safety, system integration, and mission-readiness within the context of UAS and robotics assignments."
-   ],
-   "requirements": [
-    "Skills: uas operations, robotics systems, technical writing, training and instruction, system troubleshooting, compliance and safety protocols, system integration, mission-critical operations, quality review and feedback, communication skills"
-   ],
-   "preferred": [
-    "US persons with hands-on UAS experience - commercial or defense practitioners who build, integrate, or repair uncrewed air, ground, or maritime systems.",
-    "Background in building, integrating, operating, maintaining, or repairing uncrewed aerial, ground, or maritime systems, particularly those used in defense or advanced commercial applications.",
-    "Proven expertise as a trainer or instructor able to communicate complex technical concepts effectively to diverse audiences.",
-    "Strong written and verbal communication skills with attention to clarity, accuracy, and technical rigor.",
-    "Demonstrated ability to identify and explain technical errors that could impact platform performance or safety.",
-    "Experience with system-level testing, troubleshooting, or mission-critical operations involving advanced defense or robotics technology.",
-    "Familiarity with compliance, regulatory, and safety protocols in defense or robotics domains is a plus."
-   ],
-   "how_to_apply": [],
-   "tags": [
-    "LiDAR / UAS"
-   ],
-   "degree_required": false,
-   "ai_experience_required": false,
-   "no_ai_experience_needed": true,
-   "python_mentioned": false,
-   "relevance": 6,
-   "match": 14,
-   "apply_hint": "Apply on Micro1",
-   "partner_apply": false,
-   "also_sources": [],
-   "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-30T15:42:33Z",
-   "active": false,
-   "stale": true
   }
  ]
 }

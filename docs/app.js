@@ -219,6 +219,7 @@
     metaBits.push("First seen " + (job.first_seen ? new Date(job.first_seen).toLocaleDateString() : "?") + " · source: " + (job.source || "OpenTrain AI") + ".");
     if (job.company && job.source && job.company.toLowerCase() !== job.source.toLowerCase()) metaBits.push("Company: " + job.company + ".");
     if (job.also_sources && job.also_sources.length) metaBits.push("Also listed on " + job.also_sources.join(", ") + ".");
+    if (job.source_carried) metaBits.push("Source couldn't be re-checked on the latest automated refresh" + (job.last_seen ? " (last confirmed " + new Date(job.last_seen).toLocaleString() + ")" : "") + ".");
     if (job.countries_count > 1) metaBits.push("Open to " + job.countries_count + " countries (includes the U.S.).");
     if (job.engagement) metaBits.push("Engagement: " + job.engagement + ".");
     kids.push(el("p", { class: "detail-meta", text: metaBits.join(" ") }));
