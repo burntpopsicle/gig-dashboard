@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T06:14:41Z",
+  "generated_at": "2026-12-31T14:34:04Z",
   "generator": "gig-radar-scraper",
   "source": "OpenTrain AI, Micro1, Mercor, Meridial (Invisible), and AlignList public job listings",
   "by_source": {
@@ -165,7 +165,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:15Z",
+   "last_seen": "2026-12-31T14:34:45Z",
    "active": true
   },
   {
@@ -238,7 +238,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:11Z",
+   "last_seen": "2026-12-31T14:34:38Z",
    "active": true
   },
   {
@@ -310,7 +310,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:17Z",
+   "last_seen": "2026-12-31T14:34:49Z",
    "active": true
   },
   {
@@ -382,7 +382,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:15Z",
+   "last_seen": "2026-12-31T14:34:42Z",
    "active": true
   },
   {
@@ -455,7 +455,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:19Z",
+   "last_seen": "2026-12-31T14:34:50Z",
    "active": true
   },
   {
@@ -510,7 +510,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-31T06:15:31Z",
+   "last_seen": "2026-12-31T14:35:01Z",
    "active": true
   },
   {
@@ -527,7 +527,7 @@
    "company": "",
    "posted": "2026-11-09",
    "posted_text": "Nov 9, 2026",
-   "valid_through": "2027-01-29",
+   "valid_through": "2027-01-30",
    "expired": false,
    "pay_text": "$60-$120 USD/hr",
    "pay_min": 60.0,
@@ -634,7 +634,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:13Z",
+   "last_seen": "2026-12-31T14:34:43Z",
    "active": true
   },
   {
@@ -704,7 +704,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:13Z",
+   "last_seen": "2026-12-31T14:34:42Z",
    "active": true
   },
   {
@@ -853,7 +853,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:12Z",
+   "last_seen": "2026-12-31T14:34:42Z",
    "active": true
   },
   {
@@ -997,7 +997,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:18Z",
+   "last_seen": "2026-12-31T14:34:51Z",
    "active": true
   },
   {
@@ -1012,7 +1012,7 @@
    "company": "",
    "posted": "2026-07-08",
    "posted_text": "Jul 8, 2026",
-   "valid_through": "2027-01-29",
+   "valid_through": "2027-01-30",
    "expired": false,
    "pay_text": "Up to $70 USD/hr",
    "pay_min": null,
@@ -1071,7 +1071,7 @@
     "AlignList"
    ],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:16Z",
+   "last_seen": "2026-12-31T14:34:45Z",
    "active": true
   },
   {
@@ -1132,7 +1132,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-31T06:15:27Z",
+   "last_seen": "2026-12-31T14:34:58Z",
    "active": true
   },
   {
@@ -1278,7 +1278,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:11Z",
+   "last_seen": "2026-12-31T14:34:37Z",
    "active": true
   },
   {
@@ -1343,7 +1343,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:14Z",
+   "last_seen": "2026-12-31T14:34:43Z",
    "active": true
   },
   {
@@ -1397,7 +1397,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-31T06:15:33Z",
+   "last_seen": "2026-12-31T14:35:02Z",
    "active": true
   },
   {
@@ -1418,7 +1418,7 @@
    "pay_min": 29.0,
    "pay_max": 29.0,
    "pay_unit": "hr",
-   "hours": "Part-time, 20+ hours a week",
+   "hours": "Part-time",
    "engagement": "Contract",
    "location_scope": "US only",
    "country_codes": [
@@ -1429,24 +1429,30 @@
    "summary": "Remote, work-from-home Maps Visual Design Relevance Rater job in the United States, $29/hr. Apply through OpenTrain.",
    "work": [
     "Evaluate personalized visual design and geospatial recommendations for AI training data.",
-    "Assess the aesthetic quality, readability, overall polish, viewport framing, geospatial accuracy, user-focused design elements, and content relevance of digital map designs.",
-    "Review personalized location recommendations for relevance and helpfulness.",
-    "Follow detailed evaluation guidelines, tag specific visual issues, identify Trust and Safety violations, and complete evaluations accurately and efficiently."
+    "Assess the aesthetic quality, readability, and overall polish of digital map designs.",
+    "Review viewport framing, geospatial accuracy, user-focused design elements, and content relevance.",
+    "Evaluate personalized location recommendations for relevance and helpfulness.",
+    "Follow project instructions and tag specific visual issues, such as icons that are not properly masked or labels that are too small.",
+    "Identify Trust and Safety violations while completing evaluations accurately and efficiently.",
+    "Complete a single project round, with possible invitations to future opportunities based on performance."
    ],
    "requirements": [
-    "Pay: $29 per hour.",
-    "Time: 20 hours per week minimum.",
-    "Location: Open to candidates in the United States.",
-    "Language: Professional fluency in English.",
-    "Experience: Professional experience in visual design, UI/UX, or graphic design, with strong attention to detail and the ability to follow strict instructions.",
-    "You must actively use an iPhone or another iOS device.",
-    "You must have an actively used email account and prior experience using a mapping application.",
-    "You must be comfortable providing consent for limited activity history access when needed for task personalization.",
-    "Familiarity with geospatial evaluation tools or side-by-side review interfaces is helpful."
+    "$29 per hour.",
+    "Freelance contract work.",
+    "Open to candidates based in the United States.",
+    "Proficient in English (US).",
+    "Professional experience in visual design, UI/UX, or graphic design.",
+    "An active iPhone or iOS device, because the current focus is the mobile experience.",
+    "An existing, actively used email account with prior use of a mapping application.",
+    "Exceptional attention to detail and the ability to follow strict instructions.",
+    "The ability to identify Trust and Safety violations.",
+    "Consent to allow limited activity history access for task personalization.",
+    "A desktop or laptop computer is required for the application and onboarding process.",
+    "Familiarity with geospatial tools or evaluation interfaces, including side-by-side review interfaces, is helpful."
    ],
    "preferred": [],
    "how_to_apply": [
-    "Apply on OpenTrain with your resume and then complete the application on the hiring site."
+    "Apply on OpenTrain with your resume, then complete the application on the hiring site."
    ],
    "tags": [
     "GIS"
@@ -1461,7 +1467,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-29T23:33:33Z",
-   "last_seen": "2026-12-31T06:15:16Z",
+   "last_seen": "2026-12-31T14:34:47Z",
    "active": true
   },
   {
@@ -1476,7 +1482,7 @@
    "company": "",
    "posted": "2026-11-15",
    "posted_text": "Nov 15, 2026",
-   "valid_through": "2027-01-29",
+   "valid_through": "2027-01-30",
    "expired": false,
    "pay_text": "Up to $150 USD/hr",
    "pay_min": null,
@@ -1531,7 +1537,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:09Z",
+   "last_seen": "2026-12-31T14:34:36Z",
    "active": true
   },
   {
@@ -1547,7 +1553,7 @@
    "company": "",
    "posted": "2026-07-08",
    "posted_text": "Jul 8, 2026",
-   "valid_through": "2027-01-29",
+   "valid_through": "2027-01-30",
    "expired": false,
    "pay_text": "Up to $105 USD/hr",
    "pay_min": null,
@@ -1604,7 +1610,7 @@
     "AlignList"
    ],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:11Z",
+   "last_seen": "2026-12-31T14:34:42Z",
    "active": true
   },
   {
@@ -1663,7 +1669,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-31T06:15:31Z",
+   "last_seen": "2026-12-31T14:35:01Z",
    "active": true
   },
   {
@@ -1811,7 +1817,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:12Z",
+   "last_seen": "2026-12-31T14:34:40Z",
    "active": true
   },
   {
@@ -1959,7 +1965,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:15Z",
+   "last_seen": "2026-12-31T14:34:43Z",
    "active": true
   },
   {
@@ -2025,7 +2031,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:20Z",
+   "last_seen": "2026-12-31T14:34:53Z",
    "active": true
   },
   {
@@ -2144,7 +2150,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:17Z",
+   "last_seen": "2026-12-31T14:34:48Z",
    "active": true
   },
   {
@@ -2202,7 +2208,75 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-31T06:15:31Z",
+   "last_seen": "2026-12-31T14:35:00Z",
+   "active": true
+  },
+  {
+   "id": "cmy83dogn003j08l460z7dx9u",
+   "slug": "maps-visual-design-relevance-evaluator",
+   "title": "Maps Visual Design Relevance Evaluator (English (US))",
+   "url": "https://www.opentrain.ai/jobs/maps-visual-design-relevance-evaluator--cmy83dogn003j08l460z7dx9u/",
+   "source": "OpenTrain AI",
+   "sources": [
+    "domain:geospatial"
+   ],
+   "company": "",
+   "posted": "2026-12-29",
+   "posted_text": "Dec 29, 2026",
+   "valid_through": "2027-01-30",
+   "expired": false,
+   "pay_text": "$20.3 USD/hr",
+   "pay_min": 20.3,
+   "pay_max": 20.3,
+   "pay_unit": "hr",
+   "hours": "Part-time",
+   "engagement": "Contract",
+   "location_scope": "US only",
+   "country_codes": [
+    "US"
+   ],
+   "countries_count": 1,
+   "us_ok": true,
+   "summary": "Remote job, $20.3/hr. Review digital map designs and personalized location recommendations for relevance, readability, and visual quality.",
+   "work": [
+    "Evaluate personalized search results and location recommendations for relevance and usefulness.",
+    "Review the aesthetic quality, readability, and overall polish of digital map designs.",
+    "Assess viewport framing, geospatial accuracy, content relevance, and other user-focused map elements.",
+    "Follow project instructions and tag specific issues, such as icons that are not properly masked or labels that are too small.",
+    "Complete accurate, consistent ratings that support polished and helpful digital experiences.",
+    "Work is offered on a weekly basis, with participation limited to a maximum of 3 project rounds.",
+    "Eligible raters are added to a pool of certified raters and contacted at least 48 hours before a project round begins."
+   ],
+   "requirements": [
+    "Pay: $20.30 per hour.",
+    "Estimated volume: 8 to 10 hours.",
+    "Contract type: Freelance.",
+    "Open to candidates in the United States.",
+    "Strong English (US) communication ability is required.",
+    "You must have an existing, actively used Gmail account with prior usage history on Google Maps.",
+    "You need an eye for artistic detail, intuitive design judgment, and critical thinking about spatial accuracy, relevance, and context.",
+    "Participation is limited to a maximum of 3 project rounds.",
+    "The project requires opt-in, consent-based access to limited elements of your activity history. You must review and sign a consent form before participating.",
+    "A desktop or laptop computer is required to complete the application and onboarding process. Mobile devices are not supported."
+   ],
+   "preferred": [],
+   "how_to_apply": [
+    "Apply on OpenTrain with your resume, then complete the application on the hiring site."
+   ],
+   "tags": [
+    "GIS"
+   ],
+   "degree_required": false,
+   "ai_experience_required": false,
+   "no_ai_experience_needed": false,
+   "python_mentioned": false,
+   "relevance": 10,
+   "match": 17,
+   "apply_hint": "Apply via hiring partner (usually Handshake AI)",
+   "partner_apply": true,
+   "also_sources": [],
+   "first_seen": "2026-12-29T23:33:33Z",
+   "last_seen": "2026-12-31T14:34:47Z",
    "active": true
   },
   {
@@ -2344,7 +2418,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:11Z",
+   "last_seen": "2026-12-31T14:34:38Z",
    "active": true
   },
   {
@@ -2484,7 +2558,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-31T06:15:38Z",
+   "last_seen": "2026-12-31T14:35:06Z",
    "active": true
   },
   {
@@ -2539,70 +2613,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-31T06:15:31Z",
-   "active": true
-  },
-  {
-   "id": "cmy83dogn003j08l460z7dx9u",
-   "slug": "maps-visual-design-relevance-evaluator",
-   "title": "Maps Visual Design Relevance Evaluator",
-   "url": "https://www.opentrain.ai/jobs/maps-visual-design-relevance-evaluator--cmy83dogn003j08l460z7dx9u/",
-   "source": "OpenTrain AI",
-   "sources": [
-    "domain:geospatial"
-   ],
-   "company": "",
-   "posted": "2026-12-29",
-   "posted_text": "Dec 29, 2026",
-   "valid_through": "2027-01-30",
-   "expired": false,
-   "pay_text": "$20.3 USD/hr",
-   "pay_min": 20.3,
-   "pay_max": 20.3,
-   "pay_unit": "hr",
-   "hours": "Part-time, 20+ hours a week",
-   "engagement": "Contract",
-   "location_scope": "US only",
-   "country_codes": [
-    "US"
-   ],
-   "countries_count": 1,
-   "us_ok": true,
-   "summary": "Remote job. Review digital map designs and personalized location recommendations for visual quality, readability, relevance, and spatial accuracy.",
-   "work": [
-    "Make accurate, consistent judgments that support polished digital experiences.",
-    "Evaluate the aesthetic quality, readability, and overall polish of digital map designs.",
-    "Assess viewport framing, spatial accuracy, content relevance, and other user-focused map elements.",
-    "Review personalized location recommendations for relevance and helpfulness.",
-    "Follow detailed project instructions and tag issues such as improperly masked icons and labels that are too small."
-   ],
-   "requirements": [
-    "Pay is $20.30 per hour.",
-    "The role is freelance, part-time work with a time requirement of 20+ hours per week.",
-    "Project volume is estimated at 8 to 10 hours, with project activity offered weekly and participation limited to a maximum of 3 project rounds.",
-    "Open to candidates in the United States.",
-    "Professional fluency in English (US) is required.",
-    "You need an existing, actively used Gmail account with prior usage history on Google Maps.",
-    "You need strong attention to artistic detail, intuitive design judgment, and critical thinking about spatial accuracy, relevance, and context."
-   ],
-   "preferred": [],
-   "how_to_apply": [
-    "Apply on OpenTrain with your resume, then complete the application on the hiring site."
-   ],
-   "tags": [
-    "Other"
-   ],
-   "degree_required": false,
-   "ai_experience_required": false,
-   "no_ai_experience_needed": false,
-   "python_mentioned": false,
-   "relevance": 9,
-   "match": 14,
-   "apply_hint": "Apply via hiring partner (usually Handshake AI)",
-   "partner_apply": true,
-   "also_sources": [],
-   "first_seen": "2026-12-29T23:33:33Z",
-   "last_seen": "2026-12-31T06:15:17Z",
+   "last_seen": "2026-12-31T14:35:01Z",
    "active": true
   },
   {
@@ -2741,7 +2752,7 @@
    "company": "",
    "posted": "2026-11-15",
    "posted_text": "Nov 15, 2026",
-   "valid_through": "2027-01-29",
+   "valid_through": "2027-01-30",
    "expired": false,
    "pay_text": "Up to $150 USD/hr",
    "pay_min": null,
@@ -2798,7 +2809,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:20Z",
+   "last_seen": "2026-12-31T14:34:53Z",
    "active": true
   },
   {
@@ -2869,7 +2880,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:15Z",
+   "last_seen": "2026-12-31T14:34:45Z",
    "active": true
   },
   {
@@ -2934,7 +2945,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:18Z",
+   "last_seen": "2026-12-31T14:34:48Z",
    "active": true
   },
   {
@@ -2949,7 +2960,7 @@
    "company": "",
    "posted": "2026-11-25",
    "posted_text": "Nov 25, 2026",
-   "valid_through": "2027-01-29",
+   "valid_through": "2027-01-30",
    "expired": false,
    "pay_text": "$35-$85 USD/hr",
    "pay_min": 35.0,
@@ -3004,7 +3015,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:14Z",
+   "last_seen": "2026-12-31T14:34:43Z",
    "active": true
   },
   {
@@ -3124,7 +3135,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-31T06:15:20Z",
+   "last_seen": "2026-12-31T14:34:51Z",
    "active": true
   },
   {
@@ -3192,7 +3203,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:12Z",
+   "last_seen": "2026-12-31T14:34:39Z",
    "active": true
   },
   {
@@ -3208,7 +3219,7 @@
    "company": "",
    "posted": "2026-08-13",
    "posted_text": "Aug 13, 2026",
-   "valid_through": "2027-01-29",
+   "valid_through": "2027-01-30",
    "expired": false,
    "pay_text": "Up to $30 USD/hr",
    "pay_min": null,
@@ -3265,7 +3276,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:09Z",
+   "last_seen": "2026-12-31T14:34:35Z",
    "active": true
   },
   {
@@ -3332,7 +3343,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-31T06:15:15Z",
+   "last_seen": "2026-12-31T14:34:48Z",
    "active": true
   },
   {
@@ -3405,7 +3416,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:09Z",
+   "last_seen": "2026-12-31T14:34:35Z",
    "active": true
   },
   {
@@ -3549,7 +3560,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-31T06:15:39Z",
+   "last_seen": "2026-12-31T14:35:06Z",
    "active": true
   },
   {
@@ -3696,7 +3707,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:13Z",
+   "last_seen": "2026-12-31T14:34:40Z",
    "active": true
   },
   {
@@ -3835,7 +3846,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-31T06:15:38Z",
+   "last_seen": "2026-12-31T14:35:06Z",
    "active": true
   },
   {
@@ -3851,7 +3862,7 @@
    "company": "",
    "posted": "2026-12-11",
    "posted_text": "Dec 11, 2026",
-   "valid_through": "2027-01-29",
+   "valid_through": "2027-01-30",
    "expired": false,
    "pay_text": "Up to $60 USD/hr",
    "pay_min": null,
@@ -3916,7 +3927,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:12Z",
+   "last_seen": "2026-12-31T14:34:39Z",
    "active": true
   },
   {
@@ -3931,7 +3942,7 @@
    "company": "",
    "posted": "2026-12-05",
    "posted_text": "Dec 5, 2026",
-   "valid_through": "2027-01-29",
+   "valid_through": "2027-01-30",
    "expired": false,
    "pay_text": "$30-$50 USD/hr",
    "pay_min": 30.0,
@@ -4034,7 +4045,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:08Z",
+   "last_seen": "2026-12-31T14:34:35Z",
    "active": true
   },
   {
@@ -4104,7 +4115,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:12Z",
+   "last_seen": "2026-12-31T14:34:40Z",
    "active": true
   },
   {
@@ -4120,7 +4131,7 @@
    "company": "",
    "posted": "2026-07-08",
    "posted_text": "Jul 8, 2026",
-   "valid_through": "2027-01-29",
+   "valid_through": "2027-01-30",
    "expired": false,
    "pay_text": "Up to $100 USD/hr",
    "pay_min": null,
@@ -4188,7 +4199,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:10Z",
+   "last_seen": "2026-12-31T14:34:37Z",
    "active": true
   },
   {
@@ -4256,7 +4267,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-29T17:14:20Z",
-   "last_seen": "2026-12-31T06:15:10Z",
+   "last_seen": "2026-12-31T14:34:38Z",
    "active": true
   },
   {
@@ -4325,7 +4336,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-29T17:14:20Z",
-   "last_seen": "2026-12-31T06:15:11Z",
+   "last_seen": "2026-12-31T14:34:36Z",
    "active": true
   },
   {
@@ -4386,7 +4397,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-31T06:15:43Z",
+   "last_seen": "2026-12-31T14:35:10Z",
    "active": true
   },
   {
@@ -4531,7 +4542,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:11Z",
+   "last_seen": "2026-12-31T14:34:38Z",
    "active": true
   },
   {
@@ -4592,7 +4603,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-31T06:15:43Z",
+   "last_seen": "2026-12-31T14:35:10Z",
    "active": true
   },
   {
@@ -4659,7 +4670,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:10Z",
+   "last_seen": "2026-12-31T14:34:35Z",
    "active": true
   },
   {
@@ -4728,7 +4739,7 @@
    "partner_apply": true,
    "also_sources": [],
    "first_seen": "2026-12-27T18:21:50Z",
-   "last_seen": "2026-12-31T06:15:18Z",
+   "last_seen": "2026-12-31T14:34:48Z",
    "active": true
   },
   {
@@ -4793,7 +4804,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-31T06:15:39Z",
+   "last_seen": "2026-12-31T14:35:07Z",
    "active": true
   },
   {
@@ -4858,7 +4869,7 @@
    "partner_apply": false,
    "also_sources": [],
    "first_seen": "2026-12-30T15:39:05Z",
-   "last_seen": "2026-12-31T06:15:43Z",
+   "last_seen": "2026-12-31T14:35:09Z",
    "active": true
   }
  ]
